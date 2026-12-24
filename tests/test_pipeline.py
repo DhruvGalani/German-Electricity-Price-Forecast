@@ -78,3 +78,7 @@ def test_app_shows_forecast(conn, monkeypatch):
     assert app.subheader[0].value == "Friday, 25 December 2026"
     app.slider[0].set_value(3).run()
     assert not app.exception
+    app.radio(key="lang").set_value("de").run()
+    assert not app.exception
+    assert app.subheader[0].value == "Freitag, 25. Dezember 2026"
+    assert app.slider(key="length").value == 3
