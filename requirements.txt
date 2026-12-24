@@ -1,0 +1,9 @@
+altair==6.4.0
+holidays==0.111
+lightgbm==4.7.0
+numpy==2.5.3
+pandas==3.0.5
+psycopg[binary]==3.3.11
+requests==2.34.2
+scikit-learn==1.9.1
+streamlit==1.69.0
