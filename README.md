@@ -2,6 +2,8 @@
 
 Forecasts tomorrow's hourly day-ahead electricity prices for Germany every morning, before the auction, and tracks how good each forecast was.
 
+[Deutsche Version](README.de.md)
+
 **Live app: https://german-electricity-price-forecast.streamlit.app/ **
 
 ## What it does
