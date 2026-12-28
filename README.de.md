@@ -1,6 +1,6 @@
 # Strompreisprognose für Deutschland
 
-[English](README.md) 
+[English Version](README.md) 
 
 Sagt jeden Morgen vor der Auktion die stündlichen Day-Ahead-Strompreise für den nächsten Tag voraus und verfolgt, wie gut jede Prognose war.
 
